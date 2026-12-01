@@ -31,8 +31,8 @@ Based on the P0 features defined in our PRD, the backend is divided into four ma
 ---
 
 ### 3. Technology Stack & Rationale
-* **Language & Framework:** **Python / FastAPI**
+* **Language & Framework:** **Node.js with Express.js**
 * **Why we chose it:**
-  * **Readable & Clean Syntax:** Python reads almost like plain English, making it faster to write, debug, and collaborate on as a team without getting stuck on complicated boilerplate code.
-  * **FastAPI for Modern APIs:** FastAPI is lightweight, fast, and automatically generates interactive API documentation-which makes testing TrackIt's endpoints (like submitting or searching lost items) much easier.
-  * **Strong Ecosystem for Future Features:** Since TrackIt will eventually handle image uploads and smart keyword matching between "Lost" and "Found" items, Python has reliable, built-in libraries for text processing and cloud storage integration.
+  * **Ecosystem & Familiarity:**Node.js lets us build REST APIs quickly using JavaScript, making it smooth to handle JSON data sent from the frontend.
+  * **Express Simplicity:** Express.js provides a minimal, lightweight structure that makes setting up routes (like handling lost/found item submissions) very straightforward for a student project.
+  * **Team Alignment:** This keeps our entire backend unified with what Member Two outlined, ensuring our database and server hosting choicews fit together seamlessly.
